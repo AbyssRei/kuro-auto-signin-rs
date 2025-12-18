@@ -1,0 +1,27 @@
+[package]
+name = "kuro-auto-signin-rs"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chrono = "*"
+cron = "*"
+rand = "*"
+tracing = "*"
+tracing-subscriber = { version = "*", features = ["fmt", "env-filter", "chrono"] }
+tracing-appender = "*"
+serde = { version = "*", features = ["derive"] }
+serde_json = "*"
+serde_yaml = "*"
+reqwest = { version = "*", default-features = false, features = ["rustls-tls", "json"] }
+tokio = { version = "*", features = ["rt-multi-thread", "macros", "time"] }
+clap = { version = "*", features = ["derive"] }
+uuid = { version = "*", features = ["v4"] }
+urlencoding = "*"
+base64 = "*"
+hmac = "*"
+sha2 = "*"
+lettre = { version = "*", default-features = false, features = ["smtp-transport", "tokio1", "tokio1-rustls-tls", "builder"] }
+
+[target.'cfg(windows)'.dependencies]
+winrt-notification = "*"
