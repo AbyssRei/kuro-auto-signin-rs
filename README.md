@@ -190,9 +190,9 @@ echo "{\"event\":{},\"context\":{}}" | cargo run --bin index
 
 ### Cloudflare Workers 入口
 
-如果你希望在 Cloudflare Workers 上定时执行（Cron Triggers），本仓库提供了一个独立的 Workers 工程目录：
+如果你希望在 Cloudflare Workers 上定时执行（Cron Triggers），本仓库提供了一个独立的 Workers 工程项目：
 
-- 入口工程：../kuro-auto-signin-cfworker
+- 入口工程：[kuro-auto-signin-cfworker](https://github.com/AbyssRei/kuro-auto-signin-cfworker)
 - 支持：`GET /run` 手动触发 + Cron 定时触发
 - 配置：通过 `KURO_USERS`（JSON）传入多账号 token；可选 `PUSH_WEBHOOK_URL` 接收结果
 
